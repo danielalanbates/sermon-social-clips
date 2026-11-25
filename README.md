@@ -26,5 +26,5 @@ ffmpeg at `~/.local/bin/ffmpeg` (imageio-ffmpeg symlink); `claude` CLI.
 
 History: extracted 2026-09-06 from the Weeklies pipeline (now archived in
 `Code/Archive/weeklies-archived-2026-09-06`) and the Drive shorts workspace
-(`USER@example.com Drive → daniel/code/shorts`, where the sermon-library batch
+(`church Google Drive → daniel/code/shorts`, where the sermon-library batch
 scripts and videos.db remain).
